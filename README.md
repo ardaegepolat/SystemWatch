@@ -86,4 +86,4 @@ This project is licensed under the MIT License - see [LICENSE](./LICENSE) for de
 
 ## Author
 
-Piotriox - https://github.com/Piotriox
+Arda Ege Polat - https://github.com/ardaegepolat
